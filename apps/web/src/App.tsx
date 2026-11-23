@@ -10,6 +10,7 @@ import { MenuPage } from './pages/MenuPage';
 import { OrderStatusPage } from './pages/OrderStatusPage';
 import { AdminLoginPage } from './pages/admin/AdminLoginPage';
 import { AdminDashboardPage } from './pages/admin/AdminDashboardPage';
+import { AdminDashboard } from './admin/AdminDashboard';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Analytics } from '@vercel/analytics/react';
 
@@ -110,6 +111,7 @@ const AppContent: React.FC = () => {
           <Route path="/order/:orderId" element={<OrderStatusPage />} />
           <Route path="/admin/login" element={<AdminLoginPage />} />
           <Route path="/admin/dashboard" element={<AdminDashboardPage />} />
+          <Route path="/admin" element={<AdminDashboard />} />
         </Routes>
       </main>
 
