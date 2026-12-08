@@ -6,7 +6,6 @@ import { Navbar } from './components/Navbar';
 import { CartDrawer } from './components/CartDrawer';
 import { CheckoutModal } from './components/CheckoutModal';
 import { MemberPortal } from './components/MemberPortal';
-import { LandingPage } from './pages/LandingPage';
 import { MenuPage } from './pages/MenuPage';
 import { OrderStatusPage } from './pages/OrderStatusPage';
 import { AdminLoginPage } from './pages/admin/AdminLoginPage';
@@ -108,8 +107,7 @@ const AppContent: React.FC = () => {
       )}
       <main className="flex-1">
         <Routes>
-          <Route path="/" element={<LandingPage />} />
-          <Route path="/menu" element={<MenuPage />} />
+          <Route path="/" element={<MenuPage />} />
           <Route path="/order/:orderId" element={<OrderStatusPage />} />
           <Route path="/admin/login" element={<AdminLoginPage />} />
           <Route path="/admin/dashboard" element={<AdminDashboardPage />} />
